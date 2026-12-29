@@ -4,23 +4,99 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cricket: маячок для дрона</title>
-<meta name="description" content="Cricket помогает найти упавший дрон по сигналу маячка">
+<meta name="description" content="Лёгкий маячок Cricket и приложение для iPhone и Android: после аварии маячок пищит и подаёт сигнал, а приложение ведёт к упавшему дрону">
 <meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0f14" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#e9edf1" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://getcricket.app/">
+<meta name="apple-itunes-app" content="app-id=6850546845">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://getcricket.app/">
+<meta property="og:title" content="Cricket: маячок для дрона">
+<meta property="og:description" content="После аварии маячок пищит и подаёт сигнал, а приложение ведёт к упавшему дрону">
+<meta property="og:image" content="https://getcricket.app/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icon.png">
 <link rel="apple-touch-icon" href="/icon.png">
+<link rel="preload" href="/Onest.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <header><a class="brand" href="/"><img src="/icon.png" alt="" width="36" height="36">Cricket</a></header>
-<main>
+<main class="home">
 <div class="hero"><div>
 <h1>Найдите упавший дрон</h1>
-<p>На дроне стоит лёгкий маячок Cricket. После аварии он сам начинает пищать и подавать радиосигнал, а приложение ведёт вас к нему.</p>
-<p>У маячка своя батарея, поэтому он работает, даже если аккумулятор дрона отлетел.</p>
-<p class="muted">Приложение для iPhone готовится к выпуску. На Android его можно <a href="/android-test">попробовать в закрытом тесте</a>. Для работы нужен маячок Cricket.</p>
-<p><a class="button" href="/support">Помощь и связь</a></p>
-</div><figure><img class="screen" src="/screen.png" alt="Экран поиска: шкала сигнала маячка" width="460" height="1000"><figcaption>Карта: © участники <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, SRTM; оформление © <a href="https://opentopomap.org/">OpenTopoMap</a> (CC-BY-SA)</figcaption></figure></div>
+<p>На&nbsp;дроне стоит лёгкий маячок Cricket. После аварии он&nbsp;сам начинает пищать и&nbsp;подавать радиосигнал, а&nbsp;приложение ведёт вас к&nbsp;нему.</p>
+<p>У&nbsp;маячка своя батарея, поэтому он&nbsp;работает, даже если аккумулятор дрона отлетел.</p>
+<p class="actions"><a class="button" href="https://apps.apple.com/app/id6850546845">Загрузить в&nbsp;App Store</a><a class="button ghost" href="/android-test">Android: закрытый тест</a></p>
+<p class="muted">Приложение бесплатное. Для поиска нужен маячок Cricket на&nbsp;дроне.</p>
+</div><figure><img class="screen" src="/img/signal.webp" alt="Экран поиска: сигнал 5 из 10, до маячка не дальше 22 метров" width="520" height="1131"></figure></div>
+
+<h2>Как это работает</h2>
+<ol class="steps">
+<li><img class="screen" src="/img/alarm.webp" alt="Экран маячка: тревога, был удар, маячок пищит" width="520" height="1131" loading="lazy"><h3>Дрон упал</h3><p>Маячок сам замечает аварию, пищит, мигает и&nbsp;подаёт сигнал.</p></li>
+<li><img class="screen" src="/img/go.webp" alt="Стрелка и расстояние до метки, 424 метра" width="520" height="1131" loading="lazy"><h3>Идите к&nbsp;месту</h3><p>Отметьте, где пропал дрон. Стрелка и&nbsp;расстояние поведут туда.</p></li>
+<li><img class="screen" src="/img/near.webp" alt="Экран «Рядом»: сигнал 8 из 10" width="520" height="1131" loading="lazy"><h3>Поймали сигнал</h3><p>Шкала от&nbsp;1 до&nbsp;10&nbsp;растёт, когда вы&nbsp;приближаетесь.</p></li>
+<li><img class="screen" src="/img/found.webp" alt="Экран «Шмель нашёлся» с записью событий полёта" width="520" height="1131" loading="lazy"><h3>Нашли</h3><p>Рядом слушайте писк. Приложение покажет, чем кончился полёт.</p></li>
+</ol>
+<p class="muted">Издалека маячок не&nbsp;слышен: на&nbsp;земле его сигнал ловится примерно со&nbsp;100&nbsp;метров, а&nbsp;в&nbsp;траве и&nbsp;среди деревьев&nbsp;— с&nbsp;меньшего расстояния. Поэтому сначала нужно дойти до&nbsp;места.</p>
+
+<h2>Маячок</h2>
+<div class="board">
+<figure><div class="pins"><img src="/img/board.webp" alt="Плата маячка Cricket: радиомодуль, пищалка, кнопка и светодиод" width="1400" height="943" loading="lazy"><svg viewBox="0 0 1400 943" aria-hidden="true"><path d="M1330 150 1293 300M250 70 416 30"/><circle cx="1293" cy="300" r="7"/><circle cx="416" cy="30" r="7"/></svg><span aria-hidden="true" style="left:20.7%;top:22.8%">1</span><span aria-hidden="true" style="left:66%;top:60%">2</span><span aria-hidden="true" style="left:95%;top:15.9%">3</span><span aria-hidden="true" style="left:17.9%;top:7.4%">4</span></div><figcaption>Плата маячка, 17&nbsp;×&nbsp;32&nbsp;мм. Это 3D-модель, не&nbsp;фотография</figcaption></figure>
+<ol class="legend">
+<li>Радиомодуль Bluetooth с&nbsp;антенной. Этот край платы выступает за&nbsp;раму дрона</li>
+<li>Пищалка</li>
+<li>Кнопка: проверить писк, выключить тревогу, привязать телефон, убрать на&nbsp;хранение</li>
+<li>Белый светодиод</li>
+</ol>
+</div>
+<p>Снизу платы&nbsp;— площадки под аккумулятор маячка и&nbsp;под четыре провода к&nbsp;полётному контроллеру: 5&nbsp;В, GND, TX и&nbsp;RX.</p>
+<ul>
+<li><b>Сам замечает аварию.</b> Failsafe, дизарм в&nbsp;воздухе, удар, потеря связи с&nbsp;пультом, пропавшее питание. Замена аккумулятора дрона тревогу не&nbsp;поднимает.</li>
+<li><b>Не&nbsp;зависит от&nbsp;дрона.</b> Свой аккумулятор заряжается от&nbsp;полётника, пока дрон включён.</li>
+<li><b>Не&nbsp;мешает управлению.</b> Пока дрон взведён, маячок молчит в&nbsp;эфире.</li>
+<li><b>Пищит по&nbsp;команде.</b> С&nbsp;тумблера BEEPER на&nbsp;пульте или из&nbsp;приложения.</li>
+<li><b>Знает, где был дрон.</b> Если на&nbsp;дроне есть GPS, маячок передаёт телефону последние координаты.</li>
+<li><b>Помнит последний полёт.</b> Чем он&nbsp;кончился и&nbsp;путь за&nbsp;последнюю минуту.</li>
+<li><b>Обновляется из&nbsp;приложения.</b> По&nbsp;Bluetooth, без проводов и&nbsp;программатора.</li>
+</ul>
+<table>
+<tr><th scope="row">Размер</th><td>17&nbsp;×&nbsp;32&nbsp;мм, с&nbsp;аккумулятором около 8&nbsp;мм в&nbsp;высоту</td></tr>
+<tr><th scope="row">Масса</th><td>по&nbsp;расчёту меньше 3&nbsp;г с&nbsp;аккумулятором и&nbsp;проводами</td></tr>
+<tr><th scope="row">Питание</th><td>свой Li-Po на&nbsp;50&nbsp;мА·ч, заряд от&nbsp;5&nbsp;В полётника</td></tr>
+<tr><th scope="row">Связь</th><td>Bluetooth LE на&nbsp;Nordic nRF54L15</td></tr>
+<tr><th scope="row">Звук и&nbsp;свет</th><td>пищалка не&nbsp;тише 83&nbsp;дБ с&nbsp;10&nbsp;см по&nbsp;паспорту, белый светодиод</td></tr>
+<tr><th scope="row">Полётник</th><td>Betaflight или INAV, свободный UART с&nbsp;MSP</td></tr>
+<tr><th scope="row">Дроны</th><td>от&nbsp;вупов 80&nbsp;мм и&nbsp;крупнее</td></tr>
+</table>
+<p>Без связи с&nbsp;полётником маячок тоже работает: по&nbsp;удару и&nbsp;вибрации моторов. Но&nbsp;так он&nbsp;хуже отличает падение от&nbsp;замены аккумулятора и&nbsp;не&nbsp;знает координат.</p>
+<p class="note">Сейчас собрана первая партия плат, идут испытания на&nbsp;дронах. В&nbsp;продаже маячка пока нет.</p>
+
+<h2>Приложение</h2>
+<div class="app">
+<ul>
+<li><b>Проверка перед взлётом.</b> Одним взглядом: полётник отвечает, батарея маячка заряжена, координаты есть, карта района в&nbsp;телефоне.</li>
+<li><b>Настройка по&nbsp;шагам.</b> Привязка, связь с&nbsp;полётником, имя, контакт для нашедшего и&nbsp;пробная тревога.</li>
+<li><b>Карта с&nbsp;вашим следом.</b> Видно, где вы&nbsp;уже прошли и&nbsp;где сигнал был сильнее.</li>
+<li><b>Карты без интернета.</b> Скачайте район полётов заранее.</li>
+<li><b>Вместе искать быстрее.</b> Карточка «Помогите найти» с&nbsp;QR-кодом для тех, кто готов помочь.</li>
+<li><b>Нашли чужой дрон?</b> Приложение покажет контакт владельца, если он&nbsp;его оставил.</li>
+<li><b>Ваши данные у&nbsp;вас.</b> Без регистрации, рекламы и&nbsp;аналитики. Маячки, точки и&nbsp;следы хранятся в&nbsp;телефоне.</li>
+</ul>
+<figure><img class="screen" src="/img/beacon.webp" alt="Экран маячка перед взлётом: готов к полёту" width="520" height="1131" loading="lazy"></figure>
+</div>
+<div class="stores">
+<div><h3>iPhone</h3><p>iOS&nbsp;17 и&nbsp;новее. Поиск идёт, только пока приложение открыто.</p><p><a class="button" href="https://apps.apple.com/app/id6850546845">Загрузить в&nbsp;App Store</a></p></div>
+<div><h3>Android</h3><p>Android&nbsp;8.0 и&nbsp;новее, пока в&nbsp;закрытом тесте Google Play. «Сторож» сообщит о&nbsp;тревоге, даже когда приложение закрыто.</p><p><a class="button ghost" href="/android-test">Стать тестировщиком</a></p></div>
+</div>
+
+<h2>Вопросы</h2>
+<p>Ответы на&nbsp;частые вопросы&nbsp;— на&nbsp;странице <a href="/support">«Помощь»</a>. Остальное пишите на&nbsp;<a href="mailto:support@getcricket.app">support@getcricket.app</a>.</p>
 </main>
-<footer><a href="/support">Помощь</a><a href="/privacy">Политика конфиденциальности</a><a href="mailto:support@getcricket.app">support@getcricket.app</a></footer>
+<footer><a href="/support">Помощь</a><a href="/privacy">Политика конфиденциальности</a><a href="mailto:support@getcricket.app">support@getcricket.app</a><span class="credit">Карты на&nbsp;снимках: © участники <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, SRTM; оформление © <a href="https://opentopomap.org/">OpenTopoMap</a> (CC-BY-SA)</span></footer>
 </body>
 </html>
