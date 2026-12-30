@@ -42,11 +42,11 @@
 <li><img class="screen" src="/img/near.webp" alt="Экран «Рядом»: сигнал 8 из 10" width="520" height="1131" loading="lazy"><h3>Поймали сигнал</h3><p>Шкала от&nbsp;1 до&nbsp;10&nbsp;растёт, когда вы&nbsp;приближаетесь.</p></li>
 <li><img class="screen" src="/img/found.webp" alt="Экран «Шмель нашёлся» с записью событий полёта" width="520" height="1131" loading="lazy"><h3>Нашли</h3><p>Рядом слушайте писк. Приложение покажет, чем кончился полёт.</p></li>
 </ol>
-<p class="muted">Издалека маячок не&nbsp;слышен: на&nbsp;земле его сигнал ловится примерно со&nbsp;100&nbsp;метров, а&nbsp;в&nbsp;траве и&nbsp;среди деревьев&nbsp;— с&nbsp;меньшего расстояния. Поэтому сначала нужно дойти до&nbsp;места.</p>
+<p class="muted">Сигнал маячка ловится на&nbsp;земле примерно со&nbsp;100&nbsp;метров, в&nbsp;траве и&nbsp;среди деревьев&nbsp;— ближе. Поэтому приложение сначала ведёт к&nbsp;месту, где пропал дрон.</p>
 
 <h2>Маячок</h2>
 <div class="board">
-<figure><div class="pins"><img src="/img/board.webp" alt="Плата маячка Cricket: радиомодуль, пищалка, кнопка и светодиод" width="1400" height="943" loading="lazy"><svg viewBox="0 0 1400 943" aria-hidden="true"><path d="M1330 150 1293 300M250 70 416 30"/><circle cx="1293" cy="300" r="7"/><circle cx="416" cy="30" r="7"/></svg><span aria-hidden="true" style="left:20.7%;top:22.8%">1</span><span aria-hidden="true" style="left:66%;top:60%">2</span><span aria-hidden="true" style="left:95%;top:15.9%">3</span><span aria-hidden="true" style="left:17.9%;top:7.4%">4</span></div><figcaption>Плата маячка, 17&nbsp;×&nbsp;32&nbsp;мм. Это 3D-модель, не&nbsp;фотография</figcaption></figure>
+<figure><div class="pins"><img src="/img/board.webp" alt="Плата маячка Cricket: радиомодуль, пищалка, кнопка и светодиод" width="1400" height="943" loading="lazy"><svg viewBox="0 0 1400 943" aria-hidden="true"><path d="M1330 150 1293 300M250 70 416 30"/><circle cx="1293" cy="300" r="7"/><circle cx="416" cy="30" r="7"/></svg><span aria-hidden="true" style="left:20.7%;top:22.8%">1</span><span aria-hidden="true" style="left:66%;top:60%">2</span><span aria-hidden="true" style="left:95%;top:15.9%">3</span><span aria-hidden="true" style="left:17.9%;top:7.4%">4</span></div><figcaption>Плата маячка, 17&nbsp;×&nbsp;32&nbsp;мм. 3D-модель</figcaption></figure>
 <ol class="legend">
 <li>Радиомодуль Bluetooth с&nbsp;антенной. Этот край платы выступает за&nbsp;раму дрона</li>
 <li>Пищалка</li>
@@ -73,7 +73,7 @@
 <tr><th scope="row">Полётник</th><td>Betaflight или INAV, свободный UART с&nbsp;MSP</td></tr>
 <tr><th scope="row">Дроны</th><td>от&nbsp;вупов 80&nbsp;мм и&nbsp;крупнее</td></tr>
 </table>
-<p>Без связи с&nbsp;полётником маячок тоже работает: по&nbsp;удару и&nbsp;вибрации моторов. Но&nbsp;так он&nbsp;хуже отличает падение от&nbsp;замены аккумулятора и&nbsp;не&nbsp;знает координат.</p>
+<p>Без свободного UART маячок тоже работает: аварию он&nbsp;замечает по&nbsp;удару и&nbsp;вибрации моторов, но&nbsp;координат не&nbsp;знает.</p>
 <p class="note">Сейчас собрана первая партия плат, идут испытания на&nbsp;дронах. В&nbsp;продаже маячка пока нет.</p>
 
 <h2>Приложение</h2>
@@ -81,6 +81,7 @@
 <ul>
 <li><b>Проверка перед взлётом.</b> Одним взглядом: полётник отвечает, батарея маячка заряжена, координаты есть, карта района в&nbsp;телефоне.</li>
 <li><b>Настройка по&nbsp;шагам.</b> Привязка, связь с&nbsp;полётником, имя, контакт для нашедшего и&nbsp;пробная тревога.</li>
+<li><b>Сторож на&nbsp;Android.</b> Сообщит о&nbsp;тревоге, улёте и&nbsp;севшей батарее маячка, даже когда приложение закрыто.</li>
 <li><b>Карта с&nbsp;вашим следом.</b> Видно, где вы&nbsp;уже прошли и&nbsp;где сигнал был сильнее.</li>
 <li><b>Карты без интернета.</b> Скачайте район полётов заранее.</li>
 <li><b>Вместе искать быстрее.</b> Карточка «Помогите найти» с&nbsp;QR-кодом для тех, кто готов помочь.</li>
@@ -90,8 +91,8 @@
 <figure><img class="screen" src="/img/beacon.webp" alt="Экран маячка перед взлётом: готов к полёту" width="520" height="1131" loading="lazy"></figure>
 </div>
 <div class="stores">
-<div><h3>iPhone</h3><p>iOS&nbsp;17 и&nbsp;новее. Поиск идёт, только пока приложение открыто.</p><p><a class="button" href="https://apps.apple.com/app/id6850546845">Загрузить в&nbsp;App Store</a></p></div>
-<div><h3>Android</h3><p>Android&nbsp;8.0 и&nbsp;новее, пока в&nbsp;закрытом тесте Google Play. «Сторож» сообщит о&nbsp;тревоге, даже когда приложение закрыто.</p><p><a class="button ghost" href="/android-test">Стать тестировщиком</a></p></div>
+<div><h3>iPhone</h3><p>iOS&nbsp;17 и&nbsp;новее.</p><p><a class="button" href="https://apps.apple.com/app/id6850546845">Загрузить в&nbsp;App Store</a></p></div>
+<div><h3>Android</h3><p>Android&nbsp;8.0 и&nbsp;новее. Пока в&nbsp;закрытом тесте Google Play.</p><p><a class="button ghost" href="/android-test">Стать тестировщиком</a></p></div>
 </div>
 
 <h2>Вопросы</h2>
